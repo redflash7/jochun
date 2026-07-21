@@ -1,0 +1,6 @@
+{
+  "name": "Jeju Jocheon Travel Planner",
+  "description": "제주도 조천읍 숙소 거점의 3박 4일 맞춤형 여행 일정 및 맛집 코스 플래너 (AI 비서 탑재)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
